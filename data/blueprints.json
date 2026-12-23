@@ -1,0 +1,170 @@
+[
+  {
+    "name": "Anvil",
+    "category": "Weapon",
+    "bench": "Gunsmith I",
+    "recipe": "5x Mechanical Components, 6x Simple Gun Parts",
+    "sell_price": "$5000",
+    "status": "verified"
+  },
+  {
+    "name": "Burletta",
+    "category": "Weapon",
+    "bench": "Gunsmith I",
+    "recipe": "3x Mechanical Components, 3x Simple Gun Parts",
+    "sell_price": "$5000",
+    "status": "verified"
+  },
+  {
+    "name": "IL Toro",
+    "category": "Weapon",
+    "bench": "Gunsmith I",
+    "recipe": "5x Mechanical Components, 6x Simple Gun Parts",
+    "sell_price": "$5000",
+    "status": "verified"
+  },
+  {
+    "name": "Osprey",
+    "category": "Weapon",
+    "bench": "Gunsmith II",
+    "recipe": "2x Advanced Mechanical Components, 3x Medium Gun Parts, 7x Wires",
+    "sell_price": "$5000",
+    "status": "verified"
+  },
+  {
+    "name": "Torrente",
+    "category": "Weapon",
+    "bench": "Gunsmith II",
+    "recipe": "2x Advanced Mechanical Components, 3x Medium Gun Parts, 6x Steel Spring",
+    "sell_price": "$5000",
+    "status": "verified"
+  },
+  {
+    "name": "Venator",
+    "category": "Weapon",
+    "bench": "Gunsmith II",
+    "recipe": "2x Advanced Mechanical Components, 3x Medium Gun Parts, 5x Magnet",
+    "sell_price": "$5000",
+    "status": "verified"
+  },
+  {
+    "name": "Aphelion",
+    "category": "Weapon",
+    "bench": "Gunsmith III",
+    "recipe": "3x Magnetic Accelerator, 3x Complex Gun Parts, 1x Matriarch Reactor",
+    "sell_price": "$5000",
+    "status": "verified"
+  },
+  {
+    "name": "Bettina",
+    "category": "Weapon",
+    "bench": "Gunsmith III",
+    "recipe": "3x Advanced Mechanical Components, 3x Heavy Gun Parts, 3x Canister",
+    "sell_price": "$5000",
+    "status": "verified"
+  },
+  {
+    "name": "Bobcat",
+    "category": "Weapon",
+    "bench": "Gunsmith III",
+    "recipe": "1x Magnetic Accelerator, 3x Light Gun Parts, 2x Exodus Modules",
+    "sell_price": "$5000",
+    "status": "verified"
+  },
+  {
+    "name": "Canto",
+    "category": "Weapon",
+    "bench": "Gunsmith III",
+    "recipe": "2x Advanced Mechanical Components, 5x Magnet, 3x Medium Gun Parts",
+    "sell_price": "$5000",
+    "status": "verified"
+  },
+  {
+    "name": "Dolabra",
+    "category": "Weapon",
+    "bench": "Gunsmith III",
+    "recipe": "3x Shredder Gyro, 3x Magnetic Accelerator, 2x Vaporizer Regulator",
+    "sell_price": "$5000",
+    "status": "verified"
+  },
+  {
+    "name": "Equalizer",
+    "category": "Weapon",
+    "bench": "Gunsmith III",
+    "recipe": "3x Magnetic Accelerator, 3x Complex Gun Parts, 1x Queen Reactor",
+    "sell_price": "$5000",
+    "status": "verified"
+  },
+  {
+    "name": "Hullcracker",
+    "category": "Weapon",
+    "bench": "Gunsmith III",
+    "recipe": "1x Magnetic Accelerator, 3x Heavy Gun Parts, 1x Exodus Modules",
+    "sell_price": "$5000",
+    "status": "verified"
+  },
+  {
+    "name": "Jupiter",
+    "category": "Weapon",
+    "bench": "Gunsmith III",
+    "recipe": "3x Magnetic Accelerator, 3x Complex Gun Parts, 1x Queen Reactor",
+    "sell_price": "$5000",
+    "status": "verified"
+  },
+  {
+    "name": "Tempest",
+    "category": "Weapon",
+    "bench": "Gunsmith III",
+    "recipe": "1x Magnetic Accelerator, 3x Medium Gun Parts, 2x Exodus Modules",
+    "sell_price": "$5000",
+    "status": "verified"
+  },
+  {
+    "name": "Vulcano",
+    "category": "Weapon",
+    "bench": "Gunsmith III",
+    "recipe": "1x Magnetic Accelerator, 3x Heavy Gun Parts, 1x Exodus Modules",
+    "sell_price": "$5000",
+    "status": "verified"
+  },
+  {
+    "name": "Horizontal Grip",
+    "category": "Mod",
+    "bench": "Gunsmith III",
+    "recipe": "2x Mod Components, 5x Duct Tape",
+    "sell_price": "$5000",
+    "status": "unverified"
+  },
+  {
+    "name": "Wolfpack",
+    "category": "Explosive",
+    "bench": "Explosives Station III",
+    "recipe": "2x Explosive Compound, 2x Sensors",
+    "sell_price": "$5000",
+    "status": "verified"
+  },
+  {
+    "name": "Snap Hook",
+    "category": "Utility",
+    "bench": "Utility Station III",
+    "recipe": "2x Power Rod, 3x Rope, 1x Exodus Modules",
+    "sell_price": "$5000",
+    "status": "verified"
+  },
+  {
+    "name": "Vita Shot",
+    "category": "Medical",
+    "bench": "Medical Lab III",
+    "recipe": "2x Antiseptic, 1x Syringe",
+    "sell_price": "$5000",
+    "status": "verified"
+  },
+  {
+    "name": "Vita Spray",
+    "category": "Medical",
+    "bench": "Medical Lab III",
+    "recipe": "3x Antiseptic, 1x Canister",
+    "sell_price": "$5000",
+    "status": "verified"
+  }
+]
