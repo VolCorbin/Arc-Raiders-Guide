@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ARC Raiders Guide — Workshop, Blueprints &amp; Loot</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1>ARC Raiders Field Guide</h1>
+      <p class="subtitle">Multi-file static reference for Workshop &amp; Outpost upgrades, Blueprints, and Loot/Recycling.</p>
+      <div class="legend" aria-label="Verification Legend">
+        <span class="badge badge-verified">Verified in Sources</span>
+        <span class="badge badge-disputed">Disputed / Patch Drift</span>
+        <span class="badge badge-unverified">Pending In-Game Check</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="controls" aria-label="Navigation and Search">
+      <nav class="tabs" role="tablist">
+        <button class="tab active" data-tab="stations" role="tab" aria-selected="true">Stations &amp; Scrappy</button>
+        <button class="tab" data-tab="blueprints" role="tab" aria-selected="false">Blueprints</button>
+        <button class="tab" data-tab="loot" role="tab" aria-selected="false">Loot &amp; Recycling</button>
+        <button class="tab" data-tab="notes" role="tab" aria-selected="false">Patch &amp; Discrepancy Notes</button>
+      </nav>
+      <div class="search-wrap">
+        <input id="searchInput" type="search" placeholder="Filter active tab (item, station, recipe, yield)..." aria-label="Filter active tab" />
+      </div>
+    </section>
+
+    <section id="panel-stations" class="panel active"></section>
+    <section id="panel-blueprints" class="panel"></section>
+    <section id="panel-loot" class="panel"></section>
+    <section id="panel-notes" class="panel">
+      <div class="card">
+        <h2>Known Discrepancies &amp; Rules to Keep in Mind</h2>
+        <ul class="notes-list">
+          <li><strong>Recycling vs. Salvaging:</strong> Recycling in Speranza returns fuller material yields; salvaging topside returns fewer or lower-tier components.</li>
+          <li><strong>Gunsmith Lv. 4 &amp; Research Station:</strong> Earlier Fextralife/Fandom tables only covered Gunsmith 1–3 and omitted Outpost Research Station tiers. Treat unverified tier costs as pending in-game confirmation.</li>
+          <li><strong>Conflicting Counts:</strong> Flagged items in <code>data/stations.json</code> include source-conflict notes (e.g., Medical Lab Lv. 3 Rusted Shut Medical Kit counts, Hornet Driver, Leaper Pulse Unit).</li>
+          <li><strong>Blueprint Research vs. Crafting:</strong> Crafting bench recipes are listed in <code>data/blueprints.json</code>; per-blueprint Research Points should be verified in-game before hardcoding.</li>
+          <li><strong>Trinket Exceptions:</strong> Most trinkets are safe to sell once Scrappy/Expedition/project needs (such as Cat Bed, Very Comfortable Pillow, and season-specific items) are covered.</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Deployable on Netlify from GitHub (no build command; publish directory: <code>.</code> or repo root).</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
