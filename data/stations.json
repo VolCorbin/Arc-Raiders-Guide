@@ -1,0 +1,58 @@
+[
+  {
+    "station": "Scrappy",
+    "max_level": 5,
+    "tiers": "Lv.1: None \u00b7 Lv.2: 1x Dog Collar \u00b7 Lv.3: 3x Lemon, 3x Apricot \u00b7 Lv.4: 6x Prickly Pear, 6x Olives, 1x Cat Bed \u00b7 Lv.5: 12x Mushroom, 12x Apricot, 3x Very Comfortable Pillow",
+    "notes": "Passive post-raid material/seed returns.",
+    "status": "verified"
+  },
+  {
+    "station": "Gunsmith",
+    "max_level": 4,
+    "tiers": "Lv.1: 20x Metal Parts, 20-30x Rubber Parts \u00b7 Lv.2: 3x Rusted Tools, 5x Mechanical Components, 8x Wasp Driver \u00b7 Lv.3: 3x Rusted Gear, 5x Advanced Mechanical Components, 4x Sentinel Firing Core \u00b7 Lv.4: Pending in-game verification",
+    "notes": "Lv.1 Rubber Parts count and Lv.4 requirements have source/patch drift.",
+    "status": "disputed"
+  },
+  {
+    "station": "Research Station",
+    "max_level": 4,
+    "tiers": "Lv.1-4: Pending verified tier table",
+    "notes": "Lives in Outpost; check in-game requirements before hardcoding.",
+    "status": "unverified"
+  },
+  {
+    "station": "Gear Bench",
+    "max_level": 3,
+    "tiers": "Lv.1: 25x Plastic Parts, 30x Fabric \u00b7 Lv.2: 3x Power Cable, 5x Electrical Components, 3-5x Hornet Driver \u00b7 Lv.3: 3x Industrial Battery, 5x Advanced Electrical Components, 6x Bastion Cell",
+    "notes": "Hornet Driver count conflicts across guides.",
+    "status": "disputed"
+  },
+  {
+    "station": "Medical Lab",
+    "max_level": 3,
+    "tiers": "Lv.1: 50x Fabric, 6x ARC Alloy \u00b7 Lv.2: 2x Cracked Bioscanner, 5x Durable Cloth, 8x Tick Pod \u00b7 Lv.3: 3-5x Rusted Shut Medical Kit, 8x Antiseptic, 5x Surveyor Vault",
+    "notes": "Rusted Shut Medical Kit count conflicts (3 vs 5).",
+    "status": "disputed"
+  },
+  {
+    "station": "Refiner",
+    "max_level": 3,
+    "tiers": "Lv.1: 60x Metal Parts, 5x ARC Powercell \u00b7 Lv.2: 3x Toaster, 5x ARC Motion Core, 8x Fireball Burner \u00b7 Lv.3: 3x Motor, 10x ARC Circuitry, 6x Bombardier Cell",
+    "notes": "Converts salvage into higher-tier components.",
+    "status": "verified"
+  },
+  {
+    "station": "Explosives Station",
+    "max_level": 3,
+    "tiers": "Lv.1: 50x Chemicals, 6x ARC Alloy \u00b7 Lv.2: 3x Synthesized Fuel, 5x Crude Explosives, 5x Pop Trigger \u00b7 Lv.3: 3x Laboratory Reagents, 5x Explosive Compound, 3x Rocketeer Driver",
+    "notes": "Grenades, mines, and ordnance.",
+    "status": "verified"
+  },
+  {
+    "station": "Utility Station",
+    "max_level": 3,
+    "tiers": "Lv.1: 50x Plastic Parts, 6x ARC Alloy \u00b7 Lv.2: 2x Damaged Heat Sink, 5x Electrical Components, 6x Snitch Scanner \u00b7 Lv.3: 3x Fried Motherboard, 5x Advanced Electrical Components, 3-4x Leaper Pulse Unit",
+    "notes": "Leaper Pulse Unit count conflicts across sources.",
+    "status": "disputed"
+  }
+]
